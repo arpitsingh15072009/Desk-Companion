@@ -1,12 +1,13 @@
-Item,Qty,Supplier,Cost/item,Total Cost,link
-Raspberry Pi Pico H (with headers),1,ROBU.in,$5.54,$5.54,https://robu.in/product/raspberry-pi-pico-with-headers/
-"2 inch TFT LCD Module (ST7789V, 240*320, SPI, SD)",1,ROBU.in,$5.37,$5.37,https://robu.in/product/169-inch-tft-lcd-display-screen-module-240280-st7789-driver-10-pin-spi-interface-with-soldering/
-AHT20 breakout,1,ROBU.in,$1.70,$1.70,https://robu.in/product/smartelex-aht20-temperature-humidity-sensor/
-EC11 rotary encoder with switch + knob,1,ROBU.in,$0.62,$0.62,https://robu.in/product/hongyan-ec11h-7ce15p1zy15f7-rotary-encoder-with-push-button-switch-vertical-plug-in/
-6mm tactile button,5,ROBU.in,$0.20,$1.00,https://robu.in/product/6x6x5-tactile-push-button-switch/
-Female header 1x8 2.54mm,2,ROBU.in,$0.13,$0.26,https://robu.in/product/2-54mm-1x20-pin-female-single-row-straight-header-strip-pack-of-5/?gad_source=1&gad_campaignid=20387462343&gbraid=0AAAAADvLFWcEUbcdsweYb06rDjnFx5wAy&gclid=Cj0KCQiArNTYBhCTARIsAFDons-5v8KOohuyzJerhHII3sW5sOTaqHM_HeaBk2_2p79MpNDyGG2VkooaAtyvEALw_wcB
-Female header 1x4 2.54mm,2,ROBU.in,$0.30,$0.60,https://robu.in/product/fh2-54-09-04pzd-xunpu-plugin1x4-pin-2-54mm-female-headers-rohs/
-10uF ceramic capacitor 0805,5,ROBU.in,$0.03,$0.15,https://robu.in/product/10uf-10000nf-25-v-capacitor-0805-smd-package-pack-of-10/
-100nF ceramic capacitor 0805,5,ROBU.in,$0.10,$0.50,https://robu.in/product/100nf-0805-surface-mount-multilayer-ceramic-capacitor-pack-of-40/
-Custom PCB (fabrication),5,ROBU.in,$3.54,$17.70,https://robu.in/product/online-pcb-manufacturing-service/
-Estimated total shipping,1,,,$0.00,
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+Raspberry Pi Pico H (with headers),Part,1,,5.54,https://robu.in/product/raspberry-pi-pico-with-headers/,ROBU.in,Grant,
+"2 inch TFT LCD Module (ST7789V, 240*320, SPI, SD)",Part,1,,5.37,https://robu.in/product/169-inch-tft-lcd-display-screen-module-240280-st7789-driver-10-pin-spi-interface-with-soldering/,ROBU.in,Grant,
+AHT20 breakout,Part,1,,1.70,https://robu.in/product/smartelex-aht20-temperature-humidity-sensor/,ROBU.in,Grant,
+EC11 rotary encoder with switch + knob,Part,1,,0.62,https://robu.in/product/hongyan-ec11h-7ce15p1zy15f7-rotary-encoder-with-push-button-switch-vertical-plug-in/,ROBU.in,Grant,
+6mm tactile button,Part,5,,1.00,https://robu.in/product/6x6x5-tactile-push-button-switch/,ROBU.in,Grant,
+Female header 1x8 2.54mm,Part,2,,0.26,https://robu.in/product/2-54mm-1x20-pin-female-single-row-straight-header-strip-pack-of-5/?gad_source=1&gad_campaignid=20387462343&gbraid=0AAAAADvLFWcEUbcdsweYb06rDjnFx5wAy&gclid=Cj0KCQiArNTYBhCTARIsAFDons-5v8KOohuyzJerhHII3sW5sOTaqHM_HeaBk2_2p79MpNDyGG2VkooaAtyvEALw_wcB,ROBU.in,Grant,
+Female header 1x4 2.54mm,Part,2,,0.60,https://robu.in/product/fh2-54-09-04pzd-xunpu-plugin1x4-pin-2-54mm-female-headers-rohs/,ROBU.in,Grant,
+10uF ceramic capacitor 0805,Part,5,,0.15,https://robu.in/product/10uf-10000nf-25-v-capacitor-0805-smd-package-pack-of-10/,ROBU.in,Grant,
+100nF ceramic capacitor 0805,Part,5,,0.50,https://robu.in/product/100nf-0805-surface-mount-multilayer-ceramic-capacitor-pack-of-40/,ROBU.in,Grant,
+Custom PCB (fabrication),PCB,5,,17.70,https://robu.in/product/online-pcb-manufacturing-service/,ROBU.in,Grant,
+Estimated total shipping,Shipping,1,,0.00,,,Grant,
+Total,,,,33.44,,,,
