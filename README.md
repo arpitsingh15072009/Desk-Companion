@@ -146,3 +146,10 @@ The Weather page is therefore for information only and will not provide a live u
 | Physical hardware testing | Pending |
 
 This is a Work in Progress. Check hardware compatibility and runtime status on real hardware before declaring this project complete.
+
+### Mechanical design/Enclosure 
+The current state of Desk Companion is all about the electronic hardware and the PCB design, firmware development.
+
+There was no design for a dedicated 3D-printed case made up to now. Information about the PCB and electronics is available via the corresponding KiCad project files.
+
+Design of the enclosure could be addressed in the next version.
